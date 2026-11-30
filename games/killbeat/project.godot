@@ -1,0 +1,37 @@
+config_version=5
+
+[application]
+
+config/name="KILLBEAT"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.4", "C#", "Forward Plus")
+boot_splash/bg_color=Color(0.015, 0.004, 0.03, 1)
+boot_splash/show_image=false
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1024
+window/size/window_height_override=576
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="KILLBEAT"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/anisotropic_filtering_level=0
+anti_aliasing/quality/msaa_3d=0
+scaling_3d/scale=0.55
+scaling_3d/mode=0
+environment/defaults/default_clear_color=Color(0.015, 0.004, 0.03, 1)
+
+[physics]
+
+common/physics_ticks_per_second=60
+3d/default_gravity=32.0
